@@ -1,0 +1,27 @@
+{
+    "name": "ottivo/vacation-calculator",
+    "description": "A CLI application to calculate employee vacation days.",
+    "type": "project",
+    "require": {
+        "php": "^8.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ottivo\\": "src/Ottivo/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ottivo\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mohammad Ali",
+            "email": "iam.mohamed.f.ali@gmail.com"
+        }
+    ]
+}
